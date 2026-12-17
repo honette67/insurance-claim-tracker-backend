@@ -79,7 +79,7 @@ public class AdjusterController {
     }
 
     //D3
-    @PutMapping("/{adjusterId}/claimtypes/{claimTypeId}")
+    @PutMapping("/{adjusterId}/claim-types/{claimTypeId}")
     public ResponseEntity<String> addClaimType(@PathVariable UUID adjusterId,
                                                @PathVariable UUID claimTypeId){
         String message = adjusterService.addClaimType(adjusterId, claimTypeId);

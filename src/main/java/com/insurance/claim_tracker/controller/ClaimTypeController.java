@@ -19,7 +19,7 @@ import com.insurance.claim_tracker.model.ClaimType;
 import com.insurance.claim_tracker.service.ClaimTypeService;
 
 @RestController 
-@RequestMapping("/api/claimtypes")
+@RequestMapping("/api/claim-types")
 public class ClaimTypeController {
 
     private final ClaimTypeService claimTypeService;
